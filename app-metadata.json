@@ -1,8 +1,8 @@
 {
   "name": "Aptabase",
   "source": "https://aptabase.com/",
-  "docker_image": "alaxricard/aptabase:2.7.0",
-  "version": "2.7.0",
+  "docker_image": "ghcr.io/aptabase/aptabase:main@sha256:0737af648b23e5e021b5946a8df3eaf837cdb3609a830d630a718b24b5bb7fe2",
+  "version": "1.0.1",
   "repository": "https://github.com/waskevin/tnas-app-aptabase",
   "architectures": [
     "linux/amd64",
