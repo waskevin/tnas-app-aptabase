@@ -1,6 +1,5 @@
 # Aptabase for TerraMaster TOS
 
-
 ## 应用信息
 
 - 上游项目：https://aptabase.com/
@@ -10,8 +9,6 @@
 ## 运行示例
 
 这是官方三服务部署：PostgreSQL、ClickHouse 和 Aptabase。安装前必须在 Compose 环境中设置 `AUTH_SECRET` 与 `APTABASE_DB_PASSWORD`，并按需设置 `APTABASE_BASE_URL`；仓库不包含密码、令牌或私钥。应用端口为 10001，数据持久化在 `data/postgres` 和 `data/clickhouse`。
-
-## 状态
 
 ## 应用简介
 
